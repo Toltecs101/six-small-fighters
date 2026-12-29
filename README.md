@@ -12,49 +12,69 @@ Free pixel-art characters for side-view games. Six fighters, 26 looping animatio
 
 A foundry hauler with burning hair and two pots of molten metal on a yoke.
 
-| Idle | Walk | Run | Pinwheel |
-| :---: | :---: | :---: | :---: |
-| <img src="sprites/longyoke/longyoke-idle-preview.gif" width="180" alt="Longyoke, idle"> | <img src="sprites/longyoke/longyoke-walk-preview.gif" width="180" alt="Longyoke, walk"> | <img src="sprites/longyoke/longyoke-run-preview.gif" width="180" alt="Longyoke, run"> | <img src="sprites/longyoke/longyoke-pinwheel-preview.gif" width="180" alt="Longyoke, pinwheel"> |
+Idle, walk, run and pinwheel:
+
+<img src="sprites/longyoke/longyoke-idle-preview.gif" width="200" alt="Longyoke, idle">
+<img src="sprites/longyoke/longyoke-walk-preview.gif" width="200" alt="Longyoke, walk">
+<img src="sprites/longyoke/longyoke-run-preview.gif" width="200" alt="Longyoke, run">
+<img src="sprites/longyoke/longyoke-pinwheel-preview.gif" width="200" alt="Longyoke, pinwheel">
 
 ### Tallbow
 
 A hare archer in a green hood.
 
-| Idle | Walk | Run | Lance shot |
-| :---: | :---: | :---: | :---: |
-| <img src="sprites/tallbow/tallbow-idle-preview.gif" width="180" alt="Tallbow, idle"> | <img src="sprites/tallbow/tallbow-walk-preview.gif" width="180" alt="Tallbow, walk"> | <img src="sprites/tallbow/tallbow-run-preview.gif" width="180" alt="Tallbow, run"> | <img src="sprites/tallbow/tallbow-lance-shot-preview.gif" width="180" alt="Tallbow, lance shot"> |
+Idle, walk, run and lance shot:
+
+<img src="sprites/tallbow/tallbow-idle-preview.gif" width="200" alt="Tallbow, idle">
+<img src="sprites/tallbow/tallbow-walk-preview.gif" width="200" alt="Tallbow, walk">
+<img src="sprites/tallbow/tallbow-run-preview.gif" width="200" alt="Tallbow, run">
+<img src="sprites/tallbow/tallbow-lance-shot-preview.gif" width="200" alt="Tallbow, lance shot">
 
 ### Slabcrest
 
 A plumed knight behind a shield the size of a door.
 
-| Idle | Walk | Run | Wall ram |
-| :---: | :---: | :---: | :---: |
-| <img src="sprites/slabcrest/slabcrest-idle-preview.gif" width="180" alt="Slabcrest, idle"> | <img src="sprites/slabcrest/slabcrest-walk-preview.gif" width="180" alt="Slabcrest, walk"> | <img src="sprites/slabcrest/slabcrest-run-preview.gif" width="180" alt="Slabcrest, run"> | <img src="sprites/slabcrest/slabcrest-wall-ram-preview.gif" width="180" alt="Slabcrest, wall ram"> |
+Idle, walk, run and wall ram:
+
+<img src="sprites/slabcrest/slabcrest-idle-preview.gif" width="200" alt="Slabcrest, idle">
+<img src="sprites/slabcrest/slabcrest-walk-preview.gif" width="200" alt="Slabcrest, walk">
+<img src="sprites/slabcrest/slabcrest-run-preview.gif" width="200" alt="Slabcrest, run">
+<img src="sprites/slabcrest/slabcrest-wall-ram-preview.gif" width="200" alt="Slabcrest, wall ram">
 
 ### Broadclaw
 
 A crab with one great claw that snaps like thunder.
 
-| Idle | Walk | Run | Thunder snap |
-| :---: | :---: | :---: | :---: |
-| <img src="sprites/broadclaw/broadclaw-idle-preview.gif" width="180" alt="Broadclaw, idle"> | <img src="sprites/broadclaw/broadclaw-walk-preview.gif" width="180" alt="Broadclaw, walk"> | <img src="sprites/broadclaw/broadclaw-run-preview.gif" width="180" alt="Broadclaw, run"> | <img src="sprites/broadclaw/broadclaw-thunder-snap-preview.gif" width="180" alt="Broadclaw, thunder snap"> |
+Idle, walk, run and thunder snap:
+
+<img src="sprites/broadclaw/broadclaw-idle-preview.gif" width="200" alt="Broadclaw, idle">
+<img src="sprites/broadclaw/broadclaw-walk-preview.gif" width="200" alt="Broadclaw, walk">
+<img src="sprites/broadclaw/broadclaw-run-preview.gif" width="200" alt="Broadclaw, run">
+<img src="sprites/broadclaw/broadclaw-thunder-snap-preview.gif" width="200" alt="Broadclaw, thunder snap">
 
 ### Reedshank
 
 A heron duellist in a plum tailcoat who fights with a parasol.
 
-| Idle | Walk | Run | Needle lunge | Canopy gale |
-| :---: | :---: | :---: | :---: | :---: |
-| <img src="sprites/reedshank/reedshank-idle-preview.gif" width="180" alt="Reedshank, idle"> | <img src="sprites/reedshank/reedshank-walk-preview.gif" width="180" alt="Reedshank, walk"> | <img src="sprites/reedshank/reedshank-run-preview.gif" width="180" alt="Reedshank, run"> | <img src="sprites/reedshank/reedshank-needle-lunge-preview.gif" width="180" alt="Reedshank, needle lunge"> | <img src="sprites/reedshank/reedshank-canopy-gale-preview.gif" width="180" alt="Reedshank, canopy gale"> |
+Idle, walk, run, needle lunge and canopy gale:
+
+<img src="sprites/reedshank/reedshank-idle-preview.gif" width="200" alt="Reedshank, idle">
+<img src="sprites/reedshank/reedshank-walk-preview.gif" width="200" alt="Reedshank, walk">
+<img src="sprites/reedshank/reedshank-run-preview.gif" width="200" alt="Reedshank, run">
+<img src="sprites/reedshank/reedshank-needle-lunge-preview.gif" width="200" alt="Reedshank, needle lunge">
+<img src="sprites/reedshank/reedshank-canopy-gale-preview.gif" width="200" alt="Reedshank, canopy gale">
 
 ### Lowbell
 
 A dormouse monk who lives inside a temple bell.
 
-| Idle | Walk | Run | Toll | Ground toll |
-| :---: | :---: | :---: | :---: | :---: |
-| <img src="sprites/lowbell/lowbell-idle-preview.gif" width="180" alt="Lowbell, idle"> | <img src="sprites/lowbell/lowbell-walk-preview.gif" width="180" alt="Lowbell, walk"> | <img src="sprites/lowbell/lowbell-run-preview.gif" width="180" alt="Lowbell, run"> | <img src="sprites/lowbell/lowbell-toll-preview.gif" width="180" alt="Lowbell, toll"> | <img src="sprites/lowbell/lowbell-ground-toll-preview.gif" width="180" alt="Lowbell, ground toll"> |
+Idle, walk, run, toll and ground toll:
+
+<img src="sprites/lowbell/lowbell-idle-preview.gif" width="200" alt="Lowbell, idle">
+<img src="sprites/lowbell/lowbell-walk-preview.gif" width="200" alt="Lowbell, walk">
+<img src="sprites/lowbell/lowbell-run-preview.gif" width="200" alt="Lowbell, run">
+<img src="sprites/lowbell/lowbell-toll-preview.gif" width="200" alt="Lowbell, toll">
+<img src="sprites/lowbell/lowbell-ground-toll-preview.gif" width="200" alt="Lowbell, ground toll">
 
 ## What's in the folders
 
