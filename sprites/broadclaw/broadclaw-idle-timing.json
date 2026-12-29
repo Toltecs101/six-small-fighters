@@ -1,0 +1,296 @@
+{
+ "frames": [
+  {
+   "filename": "broadclaw-idle 01",
+   "name": "Watch",
+   "phase": "Idle",
+   "frame": {
+    "x": 0,
+    "y": 0,
+    "w": 96,
+    "h": 64
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 96,
+    "h": 64
+   },
+   "sourceSize": {
+    "w": 96,
+    "h": 64
+   },
+   "duration": 140
+  },
+  {
+   "filename": "broadclaw-idle 02",
+   "name": "Shell rises",
+   "phase": "Idle",
+   "frame": {
+    "x": 96,
+    "y": 0,
+    "w": 96,
+    "h": 64
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 96,
+    "h": 64
+   },
+   "sourceSize": {
+    "w": 96,
+    "h": 64
+   },
+   "duration": 130
+  },
+  {
+   "filename": "broadclaw-idle 03",
+   "name": "Looks right",
+   "phase": "Idle",
+   "frame": {
+    "x": 192,
+    "y": 0,
+    "w": 96,
+    "h": 64
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 96,
+    "h": 64
+   },
+   "sourceSize": {
+    "w": 96,
+    "h": 64
+   },
+   "duration": 130
+  },
+  {
+   "filename": "broadclaw-idle 04",
+   "name": "Shell sinks",
+   "phase": "Idle",
+   "frame": {
+    "x": 288,
+    "y": 0,
+    "w": 96,
+    "h": 64
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 96,
+    "h": 64
+   },
+   "sourceSize": {
+    "w": 96,
+    "h": 64
+   },
+   "duration": 130
+  },
+  {
+   "filename": "broadclaw-idle 05",
+   "name": "Claw closes",
+   "phase": "Idle",
+   "frame": {
+    "x": 384,
+    "y": 0,
+    "w": 96,
+    "h": 64
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 96,
+    "h": 64
+   },
+   "sourceSize": {
+    "w": 96,
+    "h": 64
+   },
+   "duration": 130
+  },
+  {
+   "filename": "broadclaw-idle 06",
+   "name": "Feeding claw dips",
+   "phase": "Idle",
+   "frame": {
+    "x": 480,
+    "y": 0,
+    "w": 96,
+    "h": 64
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 96,
+    "h": 64
+   },
+   "sourceSize": {
+    "w": 96,
+    "h": 64
+   },
+   "duration": 110
+  },
+  {
+   "filename": "broadclaw-idle 07",
+   "name": "Lids fall",
+   "phase": "Idle",
+   "frame": {
+    "x": 576,
+    "y": 0,
+    "w": 96,
+    "h": 64
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 96,
+    "h": 64
+   },
+   "sourceSize": {
+    "w": 96,
+    "h": 64
+   },
+   "duration": 110
+  },
+  {
+   "filename": "broadclaw-idle 08",
+   "name": "Blink",
+   "phase": "Idle",
+   "frame": {
+    "x": 672,
+    "y": 0,
+    "w": 96,
+    "h": 64
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 96,
+    "h": 64
+   },
+   "sourceSize": {
+    "w": 96,
+    "h": 64
+   },
+   "duration": 90
+  },
+  {
+   "filename": "broadclaw-idle 09",
+   "name": "Lids lift",
+   "phase": "Idle",
+   "frame": {
+    "x": 0,
+    "y": 64,
+    "w": 96,
+    "h": 64
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 96,
+    "h": 64
+   },
+   "sourceSize": {
+    "w": 96,
+    "h": 64
+   },
+   "duration": 110
+  },
+  {
+   "filename": "broadclaw-idle 10",
+   "name": "Stalks stretch",
+   "phase": "Idle",
+   "frame": {
+    "x": 96,
+    "y": 64,
+    "w": 96,
+    "h": 64
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 96,
+    "h": 64
+   },
+   "sourceSize": {
+    "w": 96,
+    "h": 64
+   },
+   "duration": 130
+  }
+ ],
+ "meta": {
+  "image": "broadclaw-idle-sheet-96x64.png",
+  "format": "RGBA8888",
+  "size": {
+   "w": 768,
+   "h": 128
+  },
+  "scale": "1",
+  "cell": {
+   "w": 96,
+   "h": 64,
+   "columns": 8,
+   "rows": 2,
+   "order": "left to right, then down"
+  },
+  "pivot": {
+   "x": 46,
+   "y": 54
+  },
+  "pivotNote": "Ground point under the figure, the same in every cell of every sheet for this character.",
+  "groundLineY": 54,
+  "events": [],
+  "travel": null,
+  "facing": "right",
+  "palette": {
+   "K": "#120c18",
+   "N": "#2b1b35",
+   "S": "#50304f",
+   "T": "#7f4a63",
+   "U": "#b87a7e",
+   "W": "#5a1426",
+   "V": "#a3243a",
+   "M": "#e2424a",
+   "P": "#ff9a84",
+   "H": "#fff0e4",
+   "C": "#a98e74",
+   "L": "#ecdcb8",
+   "G": "#7f978f",
+   "B": "#c3d3c4",
+   "R": "#d3a35c",
+   "D": "#7d5630"
+  },
+  "frameTags": [
+   {
+    "name": "idle",
+    "from": 0,
+    "to": 9,
+    "direction": "forward",
+    "loopMs": 1210
+   }
+  ]
+ }
+}

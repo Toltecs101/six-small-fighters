@@ -1,0 +1,546 @@
+{
+ "frames": [
+  {
+   "filename": "lowbell-toll 01",
+   "name": "Drowsy",
+   "phase": "Ready",
+   "frame": {
+    "x": 0,
+    "y": 0,
+    "w": 96,
+    "h": 64
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 96,
+    "h": 64
+   },
+   "sourceSize": {
+    "w": 96,
+    "h": 64
+   },
+   "duration": 120
+  },
+  {
+   "filename": "lowbell-toll 02",
+   "name": "Eyes open",
+   "phase": "Anticipation",
+   "frame": {
+    "x": 96,
+    "y": 0,
+    "w": 96,
+    "h": 64
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 96,
+    "h": 64
+   },
+   "sourceSize": {
+    "w": 96,
+    "h": 64
+   },
+   "duration": 90
+  },
+  {
+   "filename": "lowbell-toll 03",
+   "name": "Hoists the log",
+   "phase": "Anticipation",
+   "frame": {
+    "x": 192,
+    "y": 0,
+    "w": 96,
+    "h": 64
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 96,
+    "h": 64
+   },
+   "sourceSize": {
+    "w": 96,
+    "h": 64
+   },
+   "duration": 80
+  },
+  {
+   "filename": "lowbell-toll 04",
+   "name": "Far foot back",
+   "phase": "Anticipation",
+   "frame": {
+    "x": 288,
+    "y": 0,
+    "w": 96,
+    "h": 64
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 96,
+    "h": 64
+   },
+   "sourceSize": {
+    "w": 96,
+    "h": 64
+   },
+   "duration": 80
+  },
+  {
+   "filename": "lowbell-toll 05",
+   "name": "Braced",
+   "phase": "Wind-up",
+   "frame": {
+    "x": 384,
+    "y": 0,
+    "w": 96,
+    "h": 64
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 96,
+    "h": 64
+   },
+   "sourceSize": {
+    "w": 96,
+    "h": 64
+   },
+   "duration": 80
+  },
+  {
+   "filename": "lowbell-toll 06",
+   "name": "Swings it wide",
+   "phase": "Wind-up",
+   "frame": {
+    "x": 480,
+    "y": 0,
+    "w": 96,
+    "h": 64
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 96,
+    "h": 64
+   },
+   "sourceSize": {
+    "w": 96,
+    "h": 64
+   },
+   "duration": 90
+  },
+  {
+   "filename": "lowbell-toll 07",
+   "name": "Holds his breath",
+   "phase": "Wind-up",
+   "frame": {
+    "x": 576,
+    "y": 0,
+    "w": 96,
+    "h": 64
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 96,
+    "h": 64
+   },
+   "sourceSize": {
+    "w": 96,
+    "h": 64
+   },
+   "duration": 170
+  },
+  {
+   "filename": "lowbell-toll 08",
+   "name": "Swings in",
+   "phase": "Action",
+   "frame": {
+    "x": 672,
+    "y": 0,
+    "w": 96,
+    "h": 64
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 96,
+    "h": 64
+   },
+   "sourceSize": {
+    "w": 96,
+    "h": 64
+   },
+   "duration": 50
+  },
+  {
+   "filename": "lowbell-toll 09",
+   "name": "Bong",
+   "phase": "Impact",
+   "frame": {
+    "x": 0,
+    "y": 64,
+    "w": 96,
+    "h": 64
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 96,
+    "h": 64
+   },
+   "sourceSize": {
+    "w": 96,
+    "h": 64
+   },
+   "duration": 40
+  },
+  {
+   "filename": "lowbell-toll 10",
+   "name": "The bell rings",
+   "phase": "Impact",
+   "frame": {
+    "x": 96,
+    "y": 64,
+    "w": 96,
+    "h": 64
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 96,
+    "h": 64
+   },
+   "sourceSize": {
+    "w": 96,
+    "h": 64
+   },
+   "duration": 120
+  },
+  {
+   "filename": "lowbell-toll 11",
+   "name": "Second note",
+   "phase": "Impact",
+   "frame": {
+    "x": 192,
+    "y": 64,
+    "w": 96,
+    "h": 64
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 96,
+    "h": 64
+   },
+   "sourceSize": {
+    "w": 96,
+    "h": 64
+   },
+   "duration": 70
+  },
+  {
+   "filename": "lowbell-toll 12",
+   "name": "Third note",
+   "phase": "Impact",
+   "frame": {
+    "x": 288,
+    "y": 64,
+    "w": 96,
+    "h": 64
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 96,
+    "h": 64
+   },
+   "sourceSize": {
+    "w": 96,
+    "h": 64
+   },
+   "duration": 70
+  },
+  {
+   "filename": "lowbell-toll 13",
+   "name": "Hum",
+   "phase": "Follow-through",
+   "frame": {
+    "x": 384,
+    "y": 64,
+    "w": 96,
+    "h": 64
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 96,
+    "h": 64
+   },
+   "sourceSize": {
+    "w": 96,
+    "h": 64
+   },
+   "duration": 80
+  },
+  {
+   "filename": "lowbell-toll 14",
+   "name": "Hum fades",
+   "phase": "Follow-through",
+   "frame": {
+    "x": 480,
+    "y": 64,
+    "w": 96,
+    "h": 64
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 96,
+    "h": 64
+   },
+   "sourceSize": {
+    "w": 96,
+    "h": 64
+   },
+   "duration": 90
+  },
+  {
+   "filename": "lowbell-toll 15",
+   "name": "Ears ringing",
+   "phase": "Follow-through",
+   "frame": {
+    "x": 576,
+    "y": 64,
+    "w": 96,
+    "h": 64
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 96,
+    "h": 64
+   },
+   "sourceSize": {
+    "w": 96,
+    "h": 64
+   },
+   "duration": 170
+  },
+  {
+   "filename": "lowbell-toll 16",
+   "name": "Far foot in",
+   "phase": "Recovery",
+   "frame": {
+    "x": 672,
+    "y": 64,
+    "w": 96,
+    "h": 64
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 96,
+    "h": 64
+   },
+   "sourceSize": {
+    "w": 96,
+    "h": 64
+   },
+   "duration": 80
+  },
+  {
+   "filename": "lowbell-toll 17",
+   "name": "Log comes down",
+   "phase": "Recovery",
+   "frame": {
+    "x": 0,
+    "y": 128,
+    "w": 96,
+    "h": 64
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 96,
+    "h": 64
+   },
+   "sourceSize": {
+    "w": 96,
+    "h": 64
+   },
+   "duration": 80
+  },
+  {
+   "filename": "lowbell-toll 18",
+   "name": "Stands it on end",
+   "phase": "Recovery",
+   "frame": {
+    "x": 96,
+    "y": 128,
+    "w": 96,
+    "h": 64
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 96,
+    "h": 64
+   },
+   "sourceSize": {
+    "w": 96,
+    "h": 64
+   },
+   "duration": 90
+  },
+  {
+   "filename": "lowbell-toll 19",
+   "name": "Lids sag",
+   "phase": "Recovery",
+   "frame": {
+    "x": 192,
+    "y": 128,
+    "w": 96,
+    "h": 64
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 96,
+    "h": 64
+   },
+   "sourceSize": {
+    "w": 96,
+    "h": 64
+   },
+   "duration": 110
+  }
+ ],
+ "meta": {
+  "image": "lowbell-toll-sheet-96x64.png",
+  "format": "RGBA8888",
+  "size": {
+   "w": 768,
+   "h": 192
+  },
+  "scale": "1",
+  "cell": {
+   "w": 96,
+   "h": 64,
+   "columns": 8,
+   "rows": 3,
+   "order": "left to right, then down"
+  },
+  "pivot": {
+   "x": 35,
+   "y": 54
+  },
+  "pivotNote": "Ground point under the figure, the same in every cell of every sheet for this character.",
+  "groundLineY": 54,
+  "events": [
+   {
+    "frame": 9,
+    "index": 8,
+    "atMs": 760,
+    "type": "contact",
+    "name": "Bong"
+   },
+   {
+    "frame": 10,
+    "index": 9,
+    "atMs": 800,
+    "type": "hit stop",
+    "name": "The bell rings"
+   },
+   {
+    "frame": 11,
+    "index": 10,
+    "atMs": 920,
+    "type": "sound ring",
+    "name": "Second note"
+   },
+   {
+    "frame": 12,
+    "index": 11,
+    "atMs": 990,
+    "type": "sound ring",
+    "name": "Third note"
+   }
+  ],
+  "travel": null,
+  "facing": "right",
+  "palette": {
+   "K": "#130f12",
+   "N": "#35261a",
+   "S": "#664720",
+   "T": "#a0732a",
+   "L": "#d9a640",
+   "X": "#ffe6a0",
+   "W": "#274f4c",
+   "V": "#4c9384",
+   "A": "#6a6055",
+   "B": "#a79a86",
+   "C": "#ddd1b6",
+   "I": "#fbf4e0",
+   "O": "#8b5f42",
+   "Q": "#c4946a",
+   "D": "#55351f",
+   "R": "#e08a7c",
+   "Y": "#ead491",
+   "G": "#9a7a45",
+   "M": "#f0a91e",
+   "P": "#ffd75a",
+   "H": "#fffbe0"
+  },
+  "frameTags": [
+   {
+    "name": "toll",
+    "from": 0,
+    "to": 18,
+    "direction": "forward",
+    "loopMs": 1760
+   }
+  ]
+ }
+}

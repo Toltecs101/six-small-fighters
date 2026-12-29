@@ -1,0 +1,269 @@
+{
+ "frames": [
+  {
+   "filename": "tallbow-run 01",
+   "name": "Contact, near foot",
+   "phase": "Run",
+   "frame": {
+    "x": 0,
+    "y": 0,
+    "w": 96,
+    "h": 64
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 96,
+    "h": 64
+   },
+   "sourceSize": {
+    "w": 96,
+    "h": 64
+   },
+   "duration": 60
+  },
+  {
+   "filename": "tallbow-run 02",
+   "name": "Down",
+   "phase": "Run",
+   "frame": {
+    "x": 96,
+    "y": 0,
+    "w": 96,
+    "h": 64
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 96,
+    "h": 64
+   },
+   "sourceSize": {
+    "w": 96,
+    "h": 64
+   },
+   "duration": 60
+  },
+  {
+   "filename": "tallbow-run 03",
+   "name": "Push off",
+   "phase": "Run",
+   "frame": {
+    "x": 192,
+    "y": 0,
+    "w": 96,
+    "h": 64
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 96,
+    "h": 64
+   },
+   "sourceSize": {
+    "w": 96,
+    "h": 64
+   },
+   "duration": 60
+  },
+  {
+   "filename": "tallbow-run 04",
+   "name": "Airborne",
+   "phase": "Run",
+   "frame": {
+    "x": 288,
+    "y": 0,
+    "w": 96,
+    "h": 64
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 96,
+    "h": 64
+   },
+   "sourceSize": {
+    "w": 96,
+    "h": 64
+   },
+   "duration": 60
+  },
+  {
+   "filename": "tallbow-run 05",
+   "name": "Contact, far foot",
+   "phase": "Run",
+   "frame": {
+    "x": 384,
+    "y": 0,
+    "w": 96,
+    "h": 64
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 96,
+    "h": 64
+   },
+   "sourceSize": {
+    "w": 96,
+    "h": 64
+   },
+   "duration": 60
+  },
+  {
+   "filename": "tallbow-run 06",
+   "name": "Down",
+   "phase": "Run",
+   "frame": {
+    "x": 480,
+    "y": 0,
+    "w": 96,
+    "h": 64
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 96,
+    "h": 64
+   },
+   "sourceSize": {
+    "w": 96,
+    "h": 64
+   },
+   "duration": 60
+  },
+  {
+   "filename": "tallbow-run 07",
+   "name": "Push off",
+   "phase": "Run",
+   "frame": {
+    "x": 576,
+    "y": 0,
+    "w": 96,
+    "h": 64
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 96,
+    "h": 64
+   },
+   "sourceSize": {
+    "w": 96,
+    "h": 64
+   },
+   "duration": 60
+  },
+  {
+   "filename": "tallbow-run 08",
+   "name": "Airborne",
+   "phase": "Run",
+   "frame": {
+    "x": 672,
+    "y": 0,
+    "w": 96,
+    "h": 64
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 96,
+    "h": 64
+   },
+   "sourceSize": {
+    "w": 96,
+    "h": 64
+   },
+   "duration": 60
+  }
+ ],
+ "meta": {
+  "image": "tallbow-run-sheet-96x64.png",
+  "format": "RGBA8888",
+  "size": {
+   "w": 768,
+   "h": 64
+  },
+  "scale": "1",
+  "cell": {
+   "w": 96,
+   "h": 64,
+   "columns": 8,
+   "rows": 1,
+   "order": "left to right, then down"
+  },
+  "pivot": {
+   "x": 46,
+   "y": 54
+  },
+  "pivotNote": "Ground point under the figure, the same in every cell of every sheet for this character.",
+  "groundLineY": 54,
+  "events": [
+   {
+    "frame": 1,
+    "index": 0,
+    "atMs": 0,
+    "type": "footfall near",
+    "name": "Contact, near foot"
+   },
+   {
+    "frame": 5,
+    "index": 4,
+    "atMs": 240,
+    "type": "footfall far",
+    "name": "Contact, far foot"
+   }
+  ],
+  "travel": {
+   "pxPerFrame": 5,
+   "pxPerLoop": 40,
+   "pxPerSecond": 83.3,
+   "note": "Drawn on the spot. Move the character this far forward each frame and planted feet hold still on the ground."
+  },
+  "facing": "right",
+  "palette": {
+   "K": "#0b0f12",
+   "N": "#15241f",
+   "S": "#2a4a3a",
+   "T": "#4a7a55",
+   "L": "#93b86c",
+   "A": "#7a5c50",
+   "B": "#b89a80",
+   "C": "#f0e3c6",
+   "X": "#fffaf0",
+   "W": "#2f1e27",
+   "D": "#673c35",
+   "O": "#b0764a",
+   "G": "#ecbd52",
+   "V": "#0f625f",
+   "M": "#22b18f",
+   "P": "#83eebc",
+   "H": "#f0fff4"
+  },
+  "frameTags": [
+   {
+    "name": "run",
+    "from": 0,
+    "to": 7,
+    "direction": "forward",
+    "loopMs": 480
+   }
+  ]
+ }
+}

@@ -1,0 +1,561 @@
+{
+ "frames": [
+  {
+   "filename": "slabcrest-wall-ram 01",
+   "name": "Guard",
+   "phase": "Ready",
+   "frame": {
+    "x": 0,
+    "y": 0,
+    "w": 96,
+    "h": 64
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 96,
+    "h": 64
+   },
+   "sourceSize": {
+    "w": 96,
+    "h": 64
+   },
+   "duration": 130
+  },
+  {
+   "filename": "slabcrest-wall-ram 02",
+   "name": "Heft",
+   "phase": "Anticipation",
+   "frame": {
+    "x": 96,
+    "y": 0,
+    "w": 96,
+    "h": 64
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 96,
+    "h": 64
+   },
+   "sourceSize": {
+    "w": 96,
+    "h": 64
+   },
+   "duration": 90
+  },
+  {
+   "filename": "slabcrest-wall-ram 03",
+   "name": "Rear foot lifts",
+   "phase": "Anticipation",
+   "frame": {
+    "x": 192,
+    "y": 0,
+    "w": 96,
+    "h": 64
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 96,
+    "h": 64
+   },
+   "sourceSize": {
+    "w": 96,
+    "h": 64
+   },
+   "duration": 80
+  },
+  {
+   "filename": "slabcrest-wall-ram 04",
+   "name": "Rear foot plants",
+   "phase": "Wind-up",
+   "frame": {
+    "x": 288,
+    "y": 0,
+    "w": 96,
+    "h": 64
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 96,
+    "h": 64
+   },
+   "sourceSize": {
+    "w": 96,
+    "h": 64
+   },
+   "duration": 80
+  },
+  {
+   "filename": "slabcrest-wall-ram 05",
+   "name": "Coil",
+   "phase": "Wind-up",
+   "frame": {
+    "x": 384,
+    "y": 0,
+    "w": 96,
+    "h": 64
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 96,
+    "h": 64
+   },
+   "sourceSize": {
+    "w": 96,
+    "h": 64
+   },
+   "duration": 90
+  },
+  {
+   "filename": "slabcrest-wall-ram 06",
+   "name": "Coiled hold",
+   "phase": "Wind-up",
+   "frame": {
+    "x": 480,
+    "y": 0,
+    "w": 96,
+    "h": 64
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 96,
+    "h": 64
+   },
+   "sourceSize": {
+    "w": 96,
+    "h": 64
+   },
+   "duration": 130
+  },
+  {
+   "filename": "slabcrest-wall-ram 07",
+   "name": "Launch",
+   "phase": "Action",
+   "frame": {
+    "x": 576,
+    "y": 0,
+    "w": 96,
+    "h": 64
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 96,
+    "h": 64
+   },
+   "sourceSize": {
+    "w": 96,
+    "h": 64
+   },
+   "duration": 50
+  },
+  {
+   "filename": "slabcrest-wall-ram 08",
+   "name": "Ram",
+   "phase": "Action",
+   "frame": {
+    "x": 672,
+    "y": 0,
+    "w": 96,
+    "h": 64
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 96,
+    "h": 64
+   },
+   "sourceSize": {
+    "w": 96,
+    "h": 64
+   },
+   "duration": 60
+  },
+  {
+   "filename": "slabcrest-wall-ram 09",
+   "name": "Hit-stop",
+   "phase": "Impact",
+   "frame": {
+    "x": 0,
+    "y": 64,
+    "w": 96,
+    "h": 64
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 96,
+    "h": 64
+   },
+   "sourceSize": {
+    "w": 96,
+    "h": 64
+   },
+   "duration": 130
+  },
+  {
+   "filename": "slabcrest-wall-ram 10",
+   "name": "Recoil",
+   "phase": "Impact",
+   "frame": {
+    "x": 96,
+    "y": 64,
+    "w": 96,
+    "h": 64
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 96,
+    "h": 64
+   },
+   "sourceSize": {
+    "w": 96,
+    "h": 64
+   },
+   "duration": 80
+  },
+  {
+   "filename": "slabcrest-wall-ram 11",
+   "name": "Rear foot catches up",
+   "phase": "Follow-through",
+   "frame": {
+    "x": 192,
+    "y": 64,
+    "w": 96,
+    "h": 64
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 96,
+    "h": 64
+   },
+   "sourceSize": {
+    "w": 96,
+    "h": 64
+   },
+   "duration": 80
+  },
+  {
+   "filename": "slabcrest-wall-ram 12",
+   "name": "Slab slams down",
+   "phase": "Follow-through",
+   "frame": {
+    "x": 288,
+    "y": 64,
+    "w": 96,
+    "h": 64
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 96,
+    "h": 64
+   },
+   "sourceSize": {
+    "w": 96,
+    "h": 64
+   },
+   "duration": 90
+  },
+  {
+   "filename": "slabcrest-wall-ram 13",
+   "name": "Lean on slab",
+   "phase": "Follow-through",
+   "frame": {
+    "x": 384,
+    "y": 64,
+    "w": 96,
+    "h": 64
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 96,
+    "h": 64
+   },
+   "sourceSize": {
+    "w": 96,
+    "h": 64
+   },
+   "duration": 190
+  },
+  {
+   "filename": "slabcrest-wall-ram 14",
+   "name": "Heave",
+   "phase": "Recovery",
+   "frame": {
+    "x": 480,
+    "y": 64,
+    "w": 96,
+    "h": 64
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 96,
+    "h": 64
+   },
+   "sourceSize": {
+    "w": 96,
+    "h": 64
+   },
+   "duration": 90
+  },
+  {
+   "filename": "slabcrest-wall-ram 15",
+   "name": "Lead foot back",
+   "phase": "Recovery",
+   "frame": {
+    "x": 576,
+    "y": 64,
+    "w": 96,
+    "h": 64
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 96,
+    "h": 64
+   },
+   "sourceSize": {
+    "w": 96,
+    "h": 64
+   },
+   "duration": 80
+  },
+  {
+   "filename": "slabcrest-wall-ram 16",
+   "name": "Lead foot down",
+   "phase": "Recovery",
+   "frame": {
+    "x": 672,
+    "y": 64,
+    "w": 96,
+    "h": 64
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 96,
+    "h": 64
+   },
+   "sourceSize": {
+    "w": 96,
+    "h": 64
+   },
+   "duration": 80
+  },
+  {
+   "filename": "slabcrest-wall-ram 17",
+   "name": "Rear foot back",
+   "phase": "Recovery",
+   "frame": {
+    "x": 0,
+    "y": 128,
+    "w": 96,
+    "h": 64
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 96,
+    "h": 64
+   },
+   "sourceSize": {
+    "w": 96,
+    "h": 64
+   },
+   "duration": 80
+  },
+  {
+   "filename": "slabcrest-wall-ram 18",
+   "name": "Set down",
+   "phase": "Recovery",
+   "frame": {
+    "x": 96,
+    "y": 128,
+    "w": 96,
+    "h": 64
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 96,
+    "h": 64
+   },
+   "sourceSize": {
+    "w": 96,
+    "h": 64
+   },
+   "duration": 90
+  },
+  {
+   "filename": "slabcrest-wall-ram 19",
+   "name": "Still",
+   "phase": "Recovery",
+   "frame": {
+    "x": 192,
+    "y": 128,
+    "w": 96,
+    "h": 64
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 96,
+    "h": 64
+   },
+   "sourceSize": {
+    "w": 96,
+    "h": 64
+   },
+   "duration": 100
+  }
+ ],
+ "meta": {
+  "image": "slabcrest-wall-ram-sheet-96x64.png",
+  "format": "RGBA8888",
+  "size": {
+   "w": 768,
+   "h": 192
+  },
+  "scale": "1",
+  "cell": {
+   "w": 96,
+   "h": 64,
+   "columns": 8,
+   "rows": 3,
+   "order": "left to right, then down"
+  },
+  "pivot": {
+   "x": 46,
+   "y": 54
+  },
+  "pivotNote": "Ground point under the figure, the same in every cell of every sheet for this character.",
+  "groundLineY": 54,
+  "events": [
+   {
+    "frame": 4,
+    "index": 3,
+    "atMs": 300,
+    "type": "footfall",
+    "name": "Rear foot plants"
+   },
+   {
+    "frame": 8,
+    "index": 7,
+    "atMs": 650,
+    "type": "contact",
+    "name": "Ram"
+   },
+   {
+    "frame": 9,
+    "index": 8,
+    "atMs": 710,
+    "type": "hit stop",
+    "name": "Hit-stop"
+   },
+   {
+    "frame": 10,
+    "index": 9,
+    "atMs": 840,
+    "type": "recoil",
+    "name": "Recoil"
+   },
+   {
+    "frame": 12,
+    "index": 11,
+    "atMs": 1000,
+    "type": "ground contact",
+    "name": "Slab slams down"
+   },
+   {
+    "frame": 16,
+    "index": 15,
+    "atMs": 1450,
+    "type": "footfall",
+    "name": "Lead foot down"
+   },
+   {
+    "frame": 18,
+    "index": 17,
+    "atMs": 1610,
+    "type": "ground contact",
+    "name": "Set down"
+   }
+  ],
+  "travel": null,
+  "facing": "right",
+  "palette": {
+   "K": "#0b0d18",
+   "N": "#20283f",
+   "S": "#435069",
+   "T": "#73879c",
+   "L": "#adbec8",
+   "X": "#f0f5f1",
+   "W": "#18245c",
+   "V": "#274ab0",
+   "M": "#3f8bf2",
+   "P": "#9cd8ff",
+   "H": "#f4fdff",
+   "D": "#7d5a30",
+   "G": "#e6ba55",
+   "B": "#b98a55",
+   "Y": "#5c718b"
+  },
+  "frameTags": [
+   {
+    "name": "wall-ram",
+    "from": 0,
+    "to": 18,
+    "direction": "forward",
+    "loopMs": 1800
+   }
+  ]
+ }
+}

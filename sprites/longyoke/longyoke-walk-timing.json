@@ -1,0 +1,270 @@
+{
+ "frames": [
+  {
+   "filename": "longyoke-walk 01",
+   "name": "Contact, near foot",
+   "phase": "Walk",
+   "frame": {
+    "x": 0,
+    "y": 0,
+    "w": 96,
+    "h": 64
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 96,
+    "h": 64
+   },
+   "sourceSize": {
+    "w": 96,
+    "h": 64
+   },
+   "duration": 120
+  },
+  {
+   "filename": "longyoke-walk 02",
+   "name": "Down",
+   "phase": "Walk",
+   "frame": {
+    "x": 96,
+    "y": 0,
+    "w": 96,
+    "h": 64
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 96,
+    "h": 64
+   },
+   "sourceSize": {
+    "w": 96,
+    "h": 64
+   },
+   "duration": 120
+  },
+  {
+   "filename": "longyoke-walk 03",
+   "name": "Passing",
+   "phase": "Walk",
+   "frame": {
+    "x": 192,
+    "y": 0,
+    "w": 96,
+    "h": 64
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 96,
+    "h": 64
+   },
+   "sourceSize": {
+    "w": 96,
+    "h": 64
+   },
+   "duration": 120
+  },
+  {
+   "filename": "longyoke-walk 04",
+   "name": "Up",
+   "phase": "Walk",
+   "frame": {
+    "x": 288,
+    "y": 0,
+    "w": 96,
+    "h": 64
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 96,
+    "h": 64
+   },
+   "sourceSize": {
+    "w": 96,
+    "h": 64
+   },
+   "duration": 120
+  },
+  {
+   "filename": "longyoke-walk 05",
+   "name": "Contact, far foot",
+   "phase": "Walk",
+   "frame": {
+    "x": 384,
+    "y": 0,
+    "w": 96,
+    "h": 64
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 96,
+    "h": 64
+   },
+   "sourceSize": {
+    "w": 96,
+    "h": 64
+   },
+   "duration": 120
+  },
+  {
+   "filename": "longyoke-walk 06",
+   "name": "Down",
+   "phase": "Walk",
+   "frame": {
+    "x": 480,
+    "y": 0,
+    "w": 96,
+    "h": 64
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 96,
+    "h": 64
+   },
+   "sourceSize": {
+    "w": 96,
+    "h": 64
+   },
+   "duration": 120
+  },
+  {
+   "filename": "longyoke-walk 07",
+   "name": "Passing",
+   "phase": "Walk",
+   "frame": {
+    "x": 576,
+    "y": 0,
+    "w": 96,
+    "h": 64
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 96,
+    "h": 64
+   },
+   "sourceSize": {
+    "w": 96,
+    "h": 64
+   },
+   "duration": 120
+  },
+  {
+   "filename": "longyoke-walk 08",
+   "name": "Up",
+   "phase": "Walk",
+   "frame": {
+    "x": 672,
+    "y": 0,
+    "w": 96,
+    "h": 64
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 96,
+    "h": 64
+   },
+   "sourceSize": {
+    "w": 96,
+    "h": 64
+   },
+   "duration": 120
+  }
+ ],
+ "meta": {
+  "image": "longyoke-walk-sheet-96x64.png",
+  "format": "RGBA8888",
+  "size": {
+   "w": 768,
+   "h": 64
+  },
+  "scale": "1",
+  "cell": {
+   "w": 96,
+   "h": 64,
+   "columns": 8,
+   "rows": 1,
+   "order": "left to right, then down"
+  },
+  "pivot": {
+   "x": 46,
+   "y": 54
+  },
+  "pivotNote": "Ground point under the figure, the same in every cell of every sheet for this character.",
+  "groundLineY": 54,
+  "events": [
+   {
+    "frame": 1,
+    "index": 0,
+    "atMs": 0,
+    "type": "footfall near",
+    "name": "Contact, near foot"
+   },
+   {
+    "frame": 5,
+    "index": 4,
+    "atMs": 480,
+    "type": "footfall far",
+    "name": "Contact, far foot"
+   }
+  ],
+  "travel": {
+   "pxPerFrame": 2,
+   "pxPerLoop": 16,
+   "pxPerSecond": 16.7,
+   "note": "Drawn on the spot. Move the character this far forward each frame and planted feet hold still on the ground."
+  },
+  "facing": "right",
+  "palette": {
+   "K": "#0c0a14",
+   "N": "#23222f",
+   "S": "#333b48",
+   "T": "#566470",
+   "L": "#93a19f",
+   "X": "#d3dad0",
+   "W": "#301c28",
+   "D": "#5a303a",
+   "E": "#b06a42",
+   "A": "#7a4434",
+   "B": "#b06c4a",
+   "C": "#e0a474",
+   "Q": "#c2ab8c",
+   "V": "#a3421f",
+   "M": "#e6752a",
+   "P": "#f8b257",
+   "H": "#fdeccb",
+   "O": "#a26a50"
+  },
+  "frameTags": [
+   {
+    "name": "walk",
+    "from": 0,
+    "to": 7,
+    "direction": "forward",
+    "loopMs": 960
+   }
+  ]
+ }
+}

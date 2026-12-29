@@ -1,0 +1,585 @@
+{
+ "frames": [
+  {
+   "filename": "reedshank-needle-lunge 01",
+   "name": "Ready",
+   "phase": "Ready",
+   "frame": {
+    "x": 0,
+    "y": 0,
+    "w": 96,
+    "h": 64
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 96,
+    "h": 64
+   },
+   "sourceSize": {
+    "w": 96,
+    "h": 64
+   },
+   "duration": 110
+  },
+  {
+   "filename": "reedshank-needle-lunge 02",
+   "name": "Cane lifts",
+   "phase": "Anticipation",
+   "frame": {
+    "x": 96,
+    "y": 0,
+    "w": 96,
+    "h": 64
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 96,
+    "h": 64
+   },
+   "sourceSize": {
+    "w": 96,
+    "h": 64
+   },
+   "duration": 80
+  },
+  {
+   "filename": "reedshank-needle-lunge 03",
+   "name": "Salute",
+   "phase": "Anticipation",
+   "frame": {
+    "x": 192,
+    "y": 0,
+    "w": 96,
+    "h": 64
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 96,
+    "h": 64
+   },
+   "sourceSize": {
+    "w": 96,
+    "h": 64
+   },
+   "duration": 80
+  },
+  {
+   "filename": "reedshank-needle-lunge 04",
+   "name": "Salute, eyes shut",
+   "phase": "Anticipation",
+   "frame": {
+    "x": 288,
+    "y": 0,
+    "w": 96,
+    "h": 64
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 96,
+    "h": 64
+   },
+   "sourceSize": {
+    "w": 96,
+    "h": 64
+   },
+   "duration": 130
+  },
+  {
+   "filename": "reedshank-needle-lunge 05",
+   "name": "Far foot back",
+   "phase": "Wind-up",
+   "frame": {
+    "x": 384,
+    "y": 0,
+    "w": 96,
+    "h": 64
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 96,
+    "h": 64
+   },
+   "sourceSize": {
+    "w": 96,
+    "h": 64
+   },
+   "duration": 70
+  },
+  {
+   "filename": "reedshank-needle-lunge 06",
+   "name": "On guard",
+   "phase": "Wind-up",
+   "frame": {
+    "x": 480,
+    "y": 0,
+    "w": 96,
+    "h": 64
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 96,
+    "h": 64
+   },
+   "sourceSize": {
+    "w": 96,
+    "h": 64
+   },
+   "duration": 80
+  },
+  {
+   "filename": "reedshank-needle-lunge 07",
+   "name": "Neck coils",
+   "phase": "Wind-up",
+   "frame": {
+    "x": 576,
+    "y": 0,
+    "w": 96,
+    "h": 64
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 96,
+    "h": 64
+   },
+   "sourceSize": {
+    "w": 96,
+    "h": 64
+   },
+   "duration": 80
+  },
+  {
+   "filename": "reedshank-needle-lunge 08",
+   "name": "Coiled hold",
+   "phase": "Wind-up",
+   "frame": {
+    "x": 672,
+    "y": 0,
+    "w": 96,
+    "h": 64
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 96,
+    "h": 64
+   },
+   "sourceSize": {
+    "w": 96,
+    "h": 64
+   },
+   "duration": 150
+  },
+  {
+   "filename": "reedshank-needle-lunge 09",
+   "name": "Kick out",
+   "phase": "Action",
+   "frame": {
+    "x": 0,
+    "y": 64,
+    "w": 96,
+    "h": 64
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 96,
+    "h": 64
+   },
+   "sourceSize": {
+    "w": 96,
+    "h": 64
+   },
+   "duration": 50
+  },
+  {
+   "filename": "reedshank-needle-lunge 10",
+   "name": "Lunge",
+   "phase": "Action",
+   "frame": {
+    "x": 96,
+    "y": 64,
+    "w": 96,
+    "h": 64
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 96,
+    "h": 64
+   },
+   "sourceSize": {
+    "w": 96,
+    "h": 64
+   },
+   "duration": 50
+  },
+  {
+   "filename": "reedshank-needle-lunge 11",
+   "name": "Needle bites",
+   "phase": "Impact",
+   "frame": {
+    "x": 192,
+    "y": 64,
+    "w": 96,
+    "h": 64
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 96,
+    "h": 64
+   },
+   "sourceSize": {
+    "w": 96,
+    "h": 64
+   },
+   "duration": 110
+  },
+  {
+   "filename": "reedshank-needle-lunge 12",
+   "name": "Draws back",
+   "phase": "Action",
+   "frame": {
+    "x": 288,
+    "y": 64,
+    "w": 96,
+    "h": 64
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 96,
+    "h": 64
+   },
+   "sourceSize": {
+    "w": 96,
+    "h": 64
+   },
+   "duration": 50
+  },
+  {
+   "filename": "reedshank-needle-lunge 13",
+   "name": "Second thrust",
+   "phase": "Action",
+   "frame": {
+    "x": 384,
+    "y": 64,
+    "w": 96,
+    "h": 64
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 96,
+    "h": 64
+   },
+   "sourceSize": {
+    "w": 96,
+    "h": 64
+   },
+   "duration": 50
+  },
+  {
+   "filename": "reedshank-needle-lunge 14",
+   "name": "Bends and holds",
+   "phase": "Impact",
+   "frame": {
+    "x": 480,
+    "y": 64,
+    "w": 96,
+    "h": 64
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 96,
+    "h": 64
+   },
+   "sourceSize": {
+    "w": 96,
+    "h": 64
+   },
+   "duration": 120
+  },
+  {
+   "filename": "reedshank-needle-lunge 15",
+   "name": "Springs off",
+   "phase": "Follow-through",
+   "frame": {
+    "x": 576,
+    "y": 64,
+    "w": 96,
+    "h": 64
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 96,
+    "h": 64
+   },
+   "sourceSize": {
+    "w": 96,
+    "h": 64
+   },
+   "duration": 80
+  },
+  {
+   "filename": "reedshank-needle-lunge 16",
+   "name": "Near foot back",
+   "phase": "Recovery",
+   "frame": {
+    "x": 672,
+    "y": 64,
+    "w": 96,
+    "h": 64
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 96,
+    "h": 64
+   },
+   "sourceSize": {
+    "w": 96,
+    "h": 64
+   },
+   "duration": 80
+  },
+  {
+   "filename": "reedshank-needle-lunge 17",
+   "name": "Near foot down",
+   "phase": "Recovery",
+   "frame": {
+    "x": 0,
+    "y": 128,
+    "w": 96,
+    "h": 64
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 96,
+    "h": 64
+   },
+   "sourceSize": {
+    "w": 96,
+    "h": 64
+   },
+   "duration": 80
+  },
+  {
+   "filename": "reedshank-needle-lunge 18",
+   "name": "Far foot in",
+   "phase": "Recovery",
+   "frame": {
+    "x": 96,
+    "y": 128,
+    "w": 96,
+    "h": 64
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 96,
+    "h": 64
+   },
+   "sourceSize": {
+    "w": 96,
+    "h": 64
+   },
+   "duration": 70
+  },
+  {
+   "filename": "reedshank-needle-lunge 19",
+   "name": "Cane taps down",
+   "phase": "Recovery",
+   "frame": {
+    "x": 192,
+    "y": 128,
+    "w": 96,
+    "h": 64
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 96,
+    "h": 64
+   },
+   "sourceSize": {
+    "w": 96,
+    "h": 64
+   },
+   "duration": 80
+  },
+  {
+   "filename": "reedshank-needle-lunge 20",
+   "name": "Straightens",
+   "phase": "Recovery",
+   "frame": {
+    "x": 288,
+    "y": 128,
+    "w": 96,
+    "h": 64
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 96,
+    "h": 64
+   },
+   "sourceSize": {
+    "w": 96,
+    "h": 64
+   },
+   "duration": 110
+  }
+ ],
+ "meta": {
+  "image": "reedshank-needle-lunge-sheet-96x64.png",
+  "format": "RGBA8888",
+  "size": {
+   "w": 768,
+   "h": 192
+  },
+  "scale": "1",
+  "cell": {
+   "w": 96,
+   "h": 64,
+   "columns": 8,
+   "rows": 3,
+   "order": "left to right, then down"
+  },
+  "pivot": {
+   "x": 38,
+   "y": 54
+  },
+  "pivotNote": "Ground point under the figure, the same in every cell of every sheet for this character.",
+  "groundLineY": 54,
+  "events": [
+   {
+    "frame": 10,
+    "index": 9,
+    "atMs": 830,
+    "type": "active",
+    "name": "Lunge"
+   },
+   {
+    "frame": 11,
+    "index": 10,
+    "atMs": 880,
+    "type": "contact",
+    "name": "Needle bites"
+   },
+   {
+    "frame": 13,
+    "index": 12,
+    "atMs": 1040,
+    "type": "active",
+    "name": "Second thrust"
+   },
+   {
+    "frame": 14,
+    "index": 13,
+    "atMs": 1090,
+    "type": "contact",
+    "name": "Bends and holds"
+   },
+   {
+    "frame": 15,
+    "index": 14,
+    "atMs": 1210,
+    "type": "recoil",
+    "name": "Springs off"
+   },
+   {
+    "frame": 19,
+    "index": 18,
+    "atMs": 1520,
+    "type": "cane tap",
+    "name": "Cane taps down"
+   }
+  ],
+  "travel": null,
+  "facing": "right",
+  "palette": {
+   "K": "#110e1b",
+   "N": "#32214f",
+   "S": "#432f5e",
+   "T": "#66488a",
+   "U": "#9474b8",
+   "A": "#59647f",
+   "B": "#8391ad",
+   "C": "#a8b8d2",
+   "H": "#45557b",
+   "X": "#f8fafc",
+   "O": "#c2702a",
+   "Y": "#f5b542",
+   "D": "#5f4d26",
+   "G": "#a0873b",
+   "L": "#dcc66c",
+   "W": "#3a1f86",
+   "V": "#6a3cd4",
+   "M": "#9c6cff",
+   "P": "#d2b8ff",
+   "I": "#faf5ff",
+   "Q": "#f0e4c8",
+   "R": "#b89c74"
+  },
+  "frameTags": [
+   {
+    "name": "needle-lunge",
+    "from": 0,
+    "to": 19,
+    "direction": "forward",
+    "loopMs": 1710
+   }
+  ]
+ }
+}

@@ -1,0 +1,249 @@
+{
+ "frames": [
+  {
+   "filename": "longyoke-idle 01",
+   "name": "Carry",
+   "phase": "Idle",
+   "frame": {
+    "x": 0,
+    "y": 0,
+    "w": 96,
+    "h": 64
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 96,
+    "h": 64
+   },
+   "sourceSize": {
+    "w": 96,
+    "h": 64
+   },
+   "duration": 130
+  },
+  {
+   "filename": "longyoke-idle 02",
+   "name": "Swing out",
+   "phase": "Idle",
+   "frame": {
+    "x": 96,
+    "y": 0,
+    "w": 96,
+    "h": 64
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 96,
+    "h": 64
+   },
+   "sourceSize": {
+    "w": 96,
+    "h": 64
+   },
+   "duration": 130
+  },
+  {
+   "filename": "longyoke-idle 03",
+   "name": "Breathe down",
+   "phase": "Idle",
+   "frame": {
+    "x": 192,
+    "y": 0,
+    "w": 96,
+    "h": 64
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 96,
+    "h": 64
+   },
+   "sourceSize": {
+    "w": 96,
+    "h": 64
+   },
+   "duration": 130
+  },
+  {
+   "filename": "longyoke-idle 04",
+   "name": "Yoke dips",
+   "phase": "Idle",
+   "frame": {
+    "x": 288,
+    "y": 0,
+    "w": 96,
+    "h": 64
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 96,
+    "h": 64
+   },
+   "sourceSize": {
+    "w": 96,
+    "h": 64
+   },
+   "duration": 130
+  },
+  {
+   "filename": "longyoke-idle 05",
+   "name": "Yoke dips low",
+   "phase": "Idle",
+   "frame": {
+    "x": 384,
+    "y": 0,
+    "w": 96,
+    "h": 64
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 96,
+    "h": 64
+   },
+   "sourceSize": {
+    "w": 96,
+    "h": 64
+   },
+   "duration": 130
+  },
+  {
+   "filename": "longyoke-idle 06",
+   "name": "Swing back",
+   "phase": "Idle",
+   "frame": {
+    "x": 480,
+    "y": 0,
+    "w": 96,
+    "h": 64
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 96,
+    "h": 64
+   },
+   "sourceSize": {
+    "w": 96,
+    "h": 64
+   },
+   "duration": 130
+  },
+  {
+   "filename": "longyoke-idle 07",
+   "name": "Breathe up",
+   "phase": "Idle",
+   "frame": {
+    "x": 576,
+    "y": 0,
+    "w": 96,
+    "h": 64
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 96,
+    "h": 64
+   },
+   "sourceSize": {
+    "w": 96,
+    "h": 64
+   },
+   "duration": 130
+  },
+  {
+   "filename": "longyoke-idle 08",
+   "name": "Yoke springs",
+   "phase": "Idle",
+   "frame": {
+    "x": 672,
+    "y": 0,
+    "w": 96,
+    "h": 64
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 96,
+    "h": 64
+   },
+   "sourceSize": {
+    "w": 96,
+    "h": 64
+   },
+   "duration": 130
+  }
+ ],
+ "meta": {
+  "image": "longyoke-idle-sheet-96x64.png",
+  "format": "RGBA8888",
+  "size": {
+   "w": 768,
+   "h": 64
+  },
+  "scale": "1",
+  "cell": {
+   "w": 96,
+   "h": 64,
+   "columns": 8,
+   "rows": 1,
+   "order": "left to right, then down"
+  },
+  "pivot": {
+   "x": 46,
+   "y": 54
+  },
+  "pivotNote": "Ground point under the figure, the same in every cell of every sheet for this character.",
+  "groundLineY": 54,
+  "events": [],
+  "travel": null,
+  "facing": "right",
+  "palette": {
+   "K": "#0c0a14",
+   "N": "#23222f",
+   "S": "#333b48",
+   "T": "#566470",
+   "L": "#93a19f",
+   "X": "#d3dad0",
+   "W": "#301c28",
+   "D": "#5a303a",
+   "O": "#a26a50",
+   "A": "#7a4434",
+   "B": "#b06c4a",
+   "C": "#e0a474",
+   "Q": "#c2ab8c",
+   "V": "#a3421f",
+   "M": "#e6752a",
+   "P": "#f8b257",
+   "H": "#fdeccb"
+  },
+  "frameTags": [
+   {
+    "name": "idle",
+    "from": 0,
+    "to": 7,
+    "direction": "forward",
+    "loopMs": 1040
+   }
+  ]
+ }
+}

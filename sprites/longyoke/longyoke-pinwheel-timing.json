@@ -1,0 +1,518 @@
+{
+ "frames": [
+  {
+   "filename": "longyoke-pinwheel 01",
+   "name": "Carry",
+   "phase": "Ready",
+   "frame": {
+    "x": 0,
+    "y": 0,
+    "w": 96,
+    "h": 64
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 96,
+    "h": 64
+   },
+   "sourceSize": {
+    "w": 96,
+    "h": 64
+   },
+   "duration": 110
+  },
+  {
+   "filename": "longyoke-pinwheel 02",
+   "name": "Sink",
+   "phase": "Anticipation",
+   "frame": {
+    "x": 96,
+    "y": 0,
+    "w": 96,
+    "h": 64
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 96,
+    "h": 64
+   },
+   "sourceSize": {
+    "w": 96,
+    "h": 64
+   },
+   "duration": 90
+  },
+  {
+   "filename": "longyoke-pinwheel 03",
+   "name": "Pivot boot steps in",
+   "phase": "Wind-up",
+   "frame": {
+    "x": 192,
+    "y": 0,
+    "w": 96,
+    "h": 64
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 96,
+    "h": 64
+   },
+   "sourceSize": {
+    "w": 96,
+    "h": 64
+   },
+   "duration": 90
+  },
+  {
+   "filename": "longyoke-pinwheel 04",
+   "name": "Coiled hold",
+   "phase": "Wind-up",
+   "frame": {
+    "x": 288,
+    "y": 0,
+    "w": 96,
+    "h": 64
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 96,
+    "h": 64
+   },
+   "sourceSize": {
+    "w": 96,
+    "h": 64
+   },
+   "duration": 190
+  },
+  {
+   "filename": "longyoke-pinwheel 05",
+   "name": "Whirl starts",
+   "phase": "Action",
+   "frame": {
+    "x": 384,
+    "y": 0,
+    "w": 96,
+    "h": 64
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 96,
+    "h": 64
+   },
+   "sourceSize": {
+    "w": 96,
+    "h": 64
+   },
+   "duration": 50
+  },
+  {
+   "filename": "longyoke-pinwheel 06",
+   "name": "Pinwheel opens",
+   "phase": "Action",
+   "frame": {
+    "x": 480,
+    "y": 0,
+    "w": 96,
+    "h": 64
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 96,
+    "h": 64
+   },
+   "sourceSize": {
+    "w": 96,
+    "h": 64
+   },
+   "duration": 50
+  },
+  {
+   "filename": "longyoke-pinwheel 07",
+   "name": "Pinwheel full",
+   "phase": "Action",
+   "frame": {
+    "x": 576,
+    "y": 0,
+    "w": 96,
+    "h": 64
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 96,
+    "h": 64
+   },
+   "sourceSize": {
+    "w": 96,
+    "h": 64
+   },
+   "duration": 70
+  },
+  {
+   "filename": "longyoke-pinwheel 08",
+   "name": "Second turn",
+   "phase": "Action",
+   "frame": {
+    "x": 672,
+    "y": 0,
+    "w": 96,
+    "h": 64
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 96,
+    "h": 64
+   },
+   "sourceSize": {
+    "w": 96,
+    "h": 64
+   },
+   "duration": 60
+  },
+  {
+   "filename": "longyoke-pinwheel 09",
+   "name": "Metal lets go",
+   "phase": "Follow-through",
+   "frame": {
+    "x": 0,
+    "y": 64,
+    "w": 96,
+    "h": 64
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 96,
+    "h": 64
+   },
+   "sourceSize": {
+    "w": 96,
+    "h": 64
+   },
+   "duration": 80
+  },
+  {
+   "filename": "longyoke-pinwheel 10",
+   "name": "Boot catches him",
+   "phase": "Follow-through",
+   "frame": {
+    "x": 96,
+    "y": 64,
+    "w": 96,
+    "h": 64
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 96,
+    "h": 64
+   },
+   "sourceSize": {
+    "w": 96,
+    "h": 64
+   },
+   "duration": 90
+  },
+  {
+   "filename": "longyoke-pinwheel 11",
+   "name": "Pots swing past",
+   "phase": "Follow-through",
+   "frame": {
+    "x": 192,
+    "y": 64,
+    "w": 96,
+    "h": 64
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 96,
+    "h": 64
+   },
+   "sourceSize": {
+    "w": 96,
+    "h": 64
+   },
+   "duration": 110
+  },
+  {
+   "filename": "longyoke-pinwheel 12",
+   "name": "Heavy hold",
+   "phase": "Follow-through",
+   "frame": {
+    "x": 288,
+    "y": 64,
+    "w": 96,
+    "h": 64
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 96,
+    "h": 64
+   },
+   "sourceSize": {
+    "w": 96,
+    "h": 64
+   },
+   "duration": 90
+  },
+  {
+   "filename": "longyoke-pinwheel 13",
+   "name": "Fire gutters",
+   "phase": "Follow-through",
+   "frame": {
+    "x": 384,
+    "y": 64,
+    "w": 96,
+    "h": 64
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 96,
+    "h": 64
+   },
+   "sourceSize": {
+    "w": 96,
+    "h": 64
+   },
+   "duration": 100
+  },
+  {
+   "filename": "longyoke-pinwheel 14",
+   "name": "Boot comes back",
+   "phase": "Recovery",
+   "frame": {
+    "x": 480,
+    "y": 64,
+    "w": 96,
+    "h": 64
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 96,
+    "h": 64
+   },
+   "sourceSize": {
+    "w": 96,
+    "h": 64
+   },
+   "duration": 90
+  },
+  {
+   "filename": "longyoke-pinwheel 15",
+   "name": "Boot down",
+   "phase": "Recovery",
+   "frame": {
+    "x": 576,
+    "y": 64,
+    "w": 96,
+    "h": 64
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 96,
+    "h": 64
+   },
+   "sourceSize": {
+    "w": 96,
+    "h": 64
+   },
+   "duration": 90
+  },
+  {
+   "filename": "longyoke-pinwheel 16",
+   "name": "Pivot boot steps out",
+   "phase": "Recovery",
+   "frame": {
+    "x": 672,
+    "y": 64,
+    "w": 96,
+    "h": 64
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 96,
+    "h": 64
+   },
+   "sourceSize": {
+    "w": 96,
+    "h": 64
+   },
+   "duration": 80
+  },
+  {
+   "filename": "longyoke-pinwheel 17",
+   "name": "Fire comes back",
+   "phase": "Recovery",
+   "frame": {
+    "x": 0,
+    "y": 128,
+    "w": 96,
+    "h": 64
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 96,
+    "h": 64
+   },
+   "sourceSize": {
+    "w": 96,
+    "h": 64
+   },
+   "duration": 90
+  },
+  {
+   "filename": "longyoke-pinwheel 18",
+   "name": "Still",
+   "phase": "Recovery",
+   "frame": {
+    "x": 96,
+    "y": 128,
+    "w": 96,
+    "h": 64
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 96,
+    "h": 64
+   },
+   "sourceSize": {
+    "w": 96,
+    "h": 64
+   },
+   "duration": 90
+  }
+ ],
+ "meta": {
+  "image": "longyoke-pinwheel-sheet-96x64.png",
+  "format": "RGBA8888",
+  "size": {
+   "w": 768,
+   "h": 192
+  },
+  "scale": "1",
+  "cell": {
+   "w": 96,
+   "h": 64,
+   "columns": 8,
+   "rows": 3,
+   "order": "left to right, then down"
+  },
+  "pivot": {
+   "x": 46,
+   "y": 54
+  },
+  "pivotNote": "Ground point under the figure, the same in every cell of every sheet for this character.",
+  "groundLineY": 54,
+  "events": [
+   {
+    "frame": 5,
+    "index": 4,
+    "atMs": 480,
+    "type": "active",
+    "name": "Whirl starts"
+   },
+   {
+    "frame": 7,
+    "index": 6,
+    "atMs": 580,
+    "type": "contact",
+    "name": "Pinwheel full"
+   },
+   {
+    "frame": 8,
+    "index": 7,
+    "atMs": 650,
+    "type": "contact",
+    "name": "Second turn"
+   },
+   {
+    "frame": 9,
+    "index": 8,
+    "atMs": 710,
+    "type": "recoil",
+    "name": "Metal lets go"
+   }
+  ],
+  "travel": null,
+  "facing": "right",
+  "palette": {
+   "K": "#0c0a14",
+   "N": "#23222f",
+   "S": "#333b48",
+   "T": "#566470",
+   "L": "#93a19f",
+   "X": "#d3dad0",
+   "W": "#301c28",
+   "D": "#5a303a",
+   "O": "#a26a50",
+   "A": "#7a4434",
+   "B": "#b06c4a",
+   "C": "#e0a474",
+   "Q": "#c2ab8c",
+   "V": "#a3421f",
+   "M": "#e6752a",
+   "P": "#f8b257",
+   "H": "#fdeccb"
+  },
+  "frameTags": [
+   {
+    "name": "pinwheel",
+    "from": 0,
+    "to": 17,
+    "direction": "forward",
+    "loopMs": 1620
+   }
+  ]
+ }
+}

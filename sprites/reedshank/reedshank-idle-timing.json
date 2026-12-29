@@ -1,0 +1,302 @@
+{
+ "frames": [
+  {
+   "filename": "reedshank-idle 01",
+   "name": "Stand",
+   "phase": "Idle",
+   "frame": {
+    "x": 0,
+    "y": 0,
+    "w": 96,
+    "h": 64
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 96,
+    "h": 64
+   },
+   "sourceSize": {
+    "w": 96,
+    "h": 64
+   },
+   "duration": 130
+  },
+  {
+   "filename": "reedshank-idle 02",
+   "name": "Breath in",
+   "phase": "Idle",
+   "frame": {
+    "x": 96,
+    "y": 0,
+    "w": 96,
+    "h": 64
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 96,
+    "h": 64
+   },
+   "sourceSize": {
+    "w": 96,
+    "h": 64
+   },
+   "duration": 120
+  },
+  {
+   "filename": "reedshank-idle 03",
+   "name": "Chest falls",
+   "phase": "Idle",
+   "frame": {
+    "x": 192,
+    "y": 0,
+    "w": 96,
+    "h": 64
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 96,
+    "h": 64
+   },
+   "sourceSize": {
+    "w": 96,
+    "h": 64
+   },
+   "duration": 120
+  },
+  {
+   "filename": "reedshank-idle 04",
+   "name": "Weight settles",
+   "phase": "Idle",
+   "frame": {
+    "x": 288,
+    "y": 0,
+    "w": 96,
+    "h": 64
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 96,
+    "h": 64
+   },
+   "sourceSize": {
+    "w": 96,
+    "h": 64
+   },
+   "duration": 120
+  },
+  {
+   "filename": "reedshank-idle 05",
+   "name": "Head follows",
+   "phase": "Idle",
+   "frame": {
+    "x": 384,
+    "y": 0,
+    "w": 96,
+    "h": 64
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 96,
+    "h": 64
+   },
+   "sourceSize": {
+    "w": 96,
+    "h": 64
+   },
+   "duration": 130
+  },
+  {
+   "filename": "reedshank-idle 06",
+   "name": "Eye half shut",
+   "phase": "Idle",
+   "frame": {
+    "x": 480,
+    "y": 0,
+    "w": 96,
+    "h": 64
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 96,
+    "h": 64
+   },
+   "sourceSize": {
+    "w": 96,
+    "h": 64
+   },
+   "duration": 150
+  },
+  {
+   "filename": "reedshank-idle 07",
+   "name": "Blink",
+   "phase": "Idle",
+   "frame": {
+    "x": 576,
+    "y": 0,
+    "w": 96,
+    "h": 64
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 96,
+    "h": 64
+   },
+   "sourceSize": {
+    "w": 96,
+    "h": 64
+   },
+   "duration": 120
+  },
+  {
+   "filename": "reedshank-idle 08",
+   "name": "Chest rises",
+   "phase": "Idle",
+   "frame": {
+    "x": 672,
+    "y": 0,
+    "w": 96,
+    "h": 64
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 96,
+    "h": 64
+   },
+   "sourceSize": {
+    "w": 96,
+    "h": 64
+   },
+   "duration": 120
+  },
+  {
+   "filename": "reedshank-idle 09",
+   "name": "Head lifts",
+   "phase": "Idle",
+   "frame": {
+    "x": 0,
+    "y": 64,
+    "w": 96,
+    "h": 64
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 96,
+    "h": 64
+   },
+   "sourceSize": {
+    "w": 96,
+    "h": 64
+   },
+   "duration": 120
+  },
+  {
+   "filename": "reedshank-idle 10",
+   "name": "Tails settle",
+   "phase": "Idle",
+   "frame": {
+    "x": 96,
+    "y": 64,
+    "w": 96,
+    "h": 64
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 96,
+    "h": 64
+   },
+   "sourceSize": {
+    "w": 96,
+    "h": 64
+   },
+   "duration": 130
+  }
+ ],
+ "meta": {
+  "image": "reedshank-idle-sheet-96x64.png",
+  "format": "RGBA8888",
+  "size": {
+   "w": 768,
+   "h": 128
+  },
+  "scale": "1",
+  "cell": {
+   "w": 96,
+   "h": 64,
+   "columns": 8,
+   "rows": 2,
+   "order": "left to right, then down"
+  },
+  "pivot": {
+   "x": 38,
+   "y": 54
+  },
+  "pivotNote": "Ground point under the figure, the same in every cell of every sheet for this character.",
+  "groundLineY": 54,
+  "events": [],
+  "travel": null,
+  "facing": "right",
+  "palette": {
+   "K": "#110e1b",
+   "N": "#32214f",
+   "S": "#432f5e",
+   "T": "#66488a",
+   "U": "#9474b8",
+   "A": "#59647f",
+   "B": "#8391ad",
+   "C": "#a8b8d2",
+   "H": "#45557b",
+   "X": "#f8fafc",
+   "O": "#c2702a",
+   "Y": "#f5b542",
+   "D": "#5f4d26",
+   "G": "#a0873b",
+   "L": "#dcc66c",
+   "W": "#3a1f86",
+   "V": "#6a3cd4",
+   "M": "#9c6cff",
+   "P": "#d2b8ff",
+   "I": "#faf5ff",
+   "Q": "#f0e4c8",
+   "R": "#b89c74"
+  },
+  "frameTags": [
+   {
+    "name": "idle",
+    "from": 0,
+    "to": 9,
+    "direction": "forward",
+    "loopMs": 1260
+   }
+  ]
+ }
+}
